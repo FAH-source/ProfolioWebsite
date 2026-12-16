@@ -1,0 +1,390 @@
+* {
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+background-color: #faf9f5;
+color: #183932;
+font-family: Arial, sans-serif;
+line-height: 1.6;
+}
+
+a {
+color: #096750;
+text-underline-offset: 4px;
+}
+
+
+.navbar,
+footer {
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+gap: 24px;
+padding: 18px 8%;
+background-color: #123a34;
+color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: #183932;
+}
+
+
+body.dark .navbar .nav-link,
+body.dark .navbar .navbar-brand {
+    color: white;
+}
+
+
+.navbar .nav-link:hover {
+    color: #c77719;
+}
+
+
+.navbar .nav-link.active {
+    color: #c77719;
+}
+
+.navbar a:hover,
+footer a:hover {
+text-decoration: underline;
+}
+
+.Name {
+margin-right: auto;
+font-size: 21px;
+font-weight: bold;
+}
+
+.Button {
+display: inline-block;
+background-color: #12654f;
+color: white;
+padding: 11px 22px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+}
+
+.Button:hover {
+background-color: #123a34;
+}
+
+.navbar .Button {
+background-color: #f6c56d;
+color: #173832;
+}
+
+.navbar .Button:hover {
+background-color: #ffdb98;
+}
+
+.main-content, #Get_contact {
+width: 86%;
+max-width: 1060px;
+margin: auto;
+}
+
+/* Home page */
+.Hero {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 48px;
+padding: 80px 0;
+}
+
+.Hero-text {
+max-width: 540px;
+font-size: 18px;
+}
+
+.Title, .Tools {
+color: #12654f;
+font-weight: bold;
+}
+
+.Title {
+font-size: 14px;
+text-transform: uppercase;
+letter-spacing: 2px;
+}
+
+h1, h2 {
+font-family: Georgia, serif;
+line-height: 1.1;
+margin: 0;
+margin-bottom: 20px;
+}
+
+h1 {
+font-size: 68px;
+}
+
+h1 span {
+color: #c77719;
+}
+
+h2 {
+font-size: 42px;
+}
+
+h3 {
+font-size: 21px;
+margin-bottom: 4px;
+}
+
+.Hero .Button {
+margin-top: 10px;
+}
+
+.CVphoto {
+width: 36%;
+max-width: 360px;
+border-radius: 50%;
+border: 7px solid white;
+box-shadow: 12px 12px #f6c56d;
+transition: transform 0.3s;
+}
+
+.CVphoto:hover {
+transform: scale(1.1);
+}
+
+#About_me,
+#My_projects,
+#My_skills {
+padding: 48px 0;
+border-top: 1px solid #bed1c9;
+}
+
+#About_me p, #My_skills p {
+max-width: 760px;
+margin-top: 4px;
+}
+
+.Projects {
+background-color: white;
+border-left: 4px solid #12654f;
+padding: 20px 26px;
+margin-top: 20px;
+}
+
+.Projects h3,
+.Tools,
+footer p {
+margin: 0;
+}
+
+.Projects ul {
+padding-left: 20px;
+}
+
+#Get_contact {
+max-width: 680px;
+padding: 60px 0;
+font-size: 18px;
+}
+
+footer {
+  margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 5px;
+}
+
+
+@media (max-width: 800px) {
+
+.navbar,
+footer {
+justify-content: center;
+gap: 14px;
+padding: 16px;
+text-align: center;
+}
+
+.Name {
+width: 100%;
+}
+
+.Hero {
+flex-direction: column;
+text-align: center;
+padding: 40px 0;
+padding-bottom: 55px;
+}
+
+h1 {
+font-size: 44px;
+}
+
+h2 {
+font-size: 34px;
+}
+
+.CVphoto {
+width: 75%;
+max-width: 290px;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+html {
+scroll-behavior: auto;
+}
+
+.CVphoto {
+transition: none;
+}
+}
+@media screen and (max-width: 600px) {
+  .navbar a:not(:first-child) {display: none;}
+  .navbar a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .navbar.responsive {position: relative;}
+  .navbar.responsive a.icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .navbar.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+body.dark{
+  background-color:#121212 ;
+  color: #f5f5f5;
+}
+#themeToggle {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 20px;
+}
+
+.sun-icon,
+.moon-icon {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+
+body:not(.dark) .moon-icon { opacity: 1; transform: rotate(0deg); }
+body:not(.dark) .sun-icon  { opacity: 0; transform: rotate(-90deg); }
+
+
+body.dark .sun-icon  { opacity: 1; transform: rotate(0deg); }
+body.dark .moon-icon { opacity: 0; transform: rotate(90deg); }
+
+body.dark .navbar {
+    background-color: #1e1e1e;
+}
+
+body.dark .Projects {
+    background-color: #252525;
+}
+
+body.dark .Tools,
+body.dark .Title {
+    color: #65d6b2;
+}
+
+.navbar .nav-link.active {
+    color: #f6c56d;
+}
